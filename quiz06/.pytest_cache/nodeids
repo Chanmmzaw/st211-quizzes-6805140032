@@ -1,0 +1,21 @@
+[
+  "test_mock_basics.py::test_mock_accepts_any_call",
+  "test_mock_basics.py::test_mock_attributes",
+  "test_mock_basics.py::test_mock_returns_configured_value",
+  "test_mock_exceptions.py::test_handles_gateway_failure",
+  "test_mock_time.py::test_mocked_time",
+  "test_notifications.py::test_notify_user_without_sending_email",
+  "test_patch_method.py::test_patch_gateway_method",
+  "test_payment.py::test_order_processing",
+  "test_problem.py::test_weather_description",
+  "test_retry.py::test_succeeds_after_retries",
+  "test_side_effect_func.py::test_dynamic_side_effect",
+  "test_solution_preview.py::test_freezing_weather",
+  "test_solution_preview.py::test_hot_weather",
+  "test_verify_calls.py::test_call_count",
+  "test_verify_calls.py::test_called_with_arguments",
+  "test_verify_calls.py::test_was_called",
+  "test_verify_calls.py::test_was_called_once",
+  "test_verify_payment.py::test_processor_charges_correct_amount",
+  "test_verify_payment.py::test_processor_does_not_charge_on_invalid"
+]
