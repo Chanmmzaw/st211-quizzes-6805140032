@@ -1,0 +1,16 @@
+[
+  "test_access_complete.py::test_admin_active_granted",
+  "test_access_complete.py::test_admin_inactive_denied",
+  "test_access_complete.py::test_non_admin_active_denied",
+  "test_access_complete.py::test_non_admin_inactive_denied",
+  "test_access_weak.py::test_admin_active",
+  "test_access_weak.py::test_user_inactive",
+  "test_misleading.py::test_runs_but_asserts_nothing",
+  "test_shipping.py::test_basic_shipping",
+  "test_shipping.py::test_express_shipping",
+  "test_shipping_complete.py::test_basic_shipping",
+  "test_shipping_complete.py::test_express_shipping",
+  "test_shipping_complete.py::test_free_shipping_eligible",
+  "test_shipping_complete.py::test_heavy_surcharge",
+  "test_shipping_complete.py::test_negative_weight_raises"
+]
