@@ -1,0 +1,10 @@
+[
+  "test_csv_driven.py::test_login_validation[-nopassword-False]",
+  "test_csv_driven.py::test_login_validation[admin-admin123-True]",
+  "test_csv_driven.py::test_login_validation[hacker--False]",
+  "test_csv_driven.py::test_login_validation[user-pass456-True]",
+  "test_data_driven.py::test_uppercase[123abc-123ABC]",
+  "test_data_driven.py::test_uppercase[PyTest-PYTEST]",
+  "test_data_driven.py::test_uppercase[hello-HELLO]",
+  "test_data_driven.py::test_uppercase[world-WORLD]"
+]
